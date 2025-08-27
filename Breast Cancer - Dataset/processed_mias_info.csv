@@ -1,0 +1,331 @@
+REFNUM,BG,CLASS,SEVERITY,X,Y,RADIUS,DENSITY,BI-RADS,CLASS_FULL,CLASS_GROUP,CLASS_ENC,SEVERITY_ENC,mean_pixel
+mdb001,G,CIRC,Benign,535.0,425.0,197.0,B,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.1653564453125
+mdb002,G,CIRC,Benign,522.0,280.0,69.0,B,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.20671793619791667
+mdb003,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2162243412990196
+mdb004,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.24679242302389706
+mdb005,F,CIRC,Benign,477.0,133.0,30.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.2690233417585784
+mdb005,F,CIRC,Benign,500.0,168.0,26.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.2690233417585784
+mdb006,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2903408873314951
+mdb007,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2066442153033088
+mdb008,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2562325271905637
+mdb009,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2217134363511029
+mdb010,F,CIRC,Benign,525.0,425.0,33.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.19297808478860293
+mdb011,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.19775318818933824
+mdb012,F,CIRC,Benign,471.0,458.0,40.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.26633468328737747
+mdb013,G,MISC,Benign,667.0,365.0,31.0,B,BI-RADS 3,Miscellaneous/Ill-defined Masses,Masses,4,0,0.21213809742647055
+mdb014,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2582342409620098
+mdb015,G,CIRC,Benign,595.0,864.0,68.0,B,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.17123018152573527
+mdb016,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.17521493949142156
+mdb017,G,CIRC,Benign,547.0,573.0,48.0,B,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.12808000153186275
+mdb018,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.14140289905024508
+mdb019,G,CIRC,Benign,653.0,477.0,49.0,B,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.3165625478707108
+mdb020,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2868065927542892
+mdb021,G,CIRC,Benign,493.0,125.0,49.0,B,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.2570898916207108
+mdb022,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1989647958792892
+mdb023,G,CIRC,Malignant,538.0,681.0,29.0,B,BI-RADS 4,Well-defined/Circumscribed Masses,Masses,3,1,0.2767085056678921
+mdb024,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.22515557981004902
+mdb025,F,CIRC,Benign,674.0,443.0,79.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.2520833333333333
+mdb026,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.25113166360294115
+mdb027,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.22783945121017157
+mdb028,F,CIRC,Malignant,338.0,314.0,56.0,A,BI-RADS 4,Well-defined/Circumscribed Masses,Masses,3,1,0.24789009842218138
+mdb029,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2636642156862745
+mdb030,G,MISC,Benign,322.0,676.0,43.0,B,BI-RADS 3,Miscellaneous/Ill-defined Masses,Masses,4,0,0.246002077588848
+mdb031,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.24627541934742647
+mdb032,G,MISC,Benign,388.0,742.0,66.0,B,BI-RADS 3,Miscellaneous/Ill-defined Masses,Masses,4,0,0.2852096258425245
+mdb033,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.11691320082720588
+mdb034,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.13072916666666667
+mdb035,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.11307349111519609
+mdb036,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.13083448223039212
+mdb037,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.14230143229166664
+mdb038,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.14290723613664216
+mdb039,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.11533370672487746
+mdb040,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.08747750076593137
+mdb041,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.18184192133884802
+mdb042,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.19498554304534313
+mdb043,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1193316291360294
+mdb044,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1441616881127451
+mdb045,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.17452560125612743
+mdb046,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.19233039407169117
+mdb047,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.15637637867647058
+mdb048,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.17990315755208333
+mdb049,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.3239343979779412
+mdb050,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.29069656671262256
+mdb051,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.25320638020833336
+mdb052,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.16920692593443626
+mdb053,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1381103515625
+mdb054,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.13277468213848037
+mdb055,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.18154991000306375
+mdb056,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1458599015778186
+mdb057,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.24590777228860294
+mdb058,D,MISC,Malignant,318.0,359.0,27.0,C/D,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.23011330997242646
+mdb059,F,CIRC,Benign,,,,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.12051236021752451
+mdb060,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.13039718328737743
+mdb061,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1196145450367647
+mdb062,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.14155488855698528
+mdb063,D,MISC,Benign,546.0,463.0,33.0,C/D,BI-RADS 3,Miscellaneous/Ill-defined Masses,Masses,4,0,0.20775409773284315
+mdb064,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.19954379212622547
+mdb065,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1182861328125
+mdb066,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.13225935393688726
+mdb067,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.30545199525122546
+mdb068,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.24854353362438725
+mdb069,F,CIRC,Benign,462.0,406.0,44.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.2247460458792892
+mdb070,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.24364731732536762
+mdb071,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.16351725260416666
+mdb072,G,ASYM,Malignant,266.0,517.0,28.0,B,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.13672257965686274
+mdb073,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1579977596507353
+mdb074,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.13636857575061273
+mdb075,F,ASYM,Malignant,468.0,717.0,23.0,A,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.17976457184436273
+mdb076,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.19505902458639704
+mdb077,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2623334099264706
+mdb078,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.22102553423713234
+mdb079,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.19231124578737746
+mdb080,F,CIRC,Benign,432.0,149.0,20.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.19325788909313724
+mdb081,G,ASYM,Benign,492.0,473.0,131.0,B,BI-RADS 3,Asymmetry,Architectural Distortion & Asymmetry,1,0,0.25908131318933825
+mdb082,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.27650122549019607
+mdb083,G,ASYM,Benign,544.0,194.0,38.0,B,BI-RADS 3,Asymmetry,Architectural Distortion & Asymmetry,1,0,0.2719609279258578
+mdb084,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.3170082241881127
+mdb085,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.16972297219669116
+mdb086,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.17937801585477942
+mdb087,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.16181042241115196
+mdb088,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.17406460631127452
+mdb089,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1692792107077206
+mdb090,G,ASYM,Malignant,510.0,547.0,49.0,B,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.19984011182598038
+mdb091,F,CIRC,Benign,680.0,494.0,20.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.15662674249387254
+mdb092,F,ASYM,Malignant,423.0,662.0,43.0,A,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.15193613089767155
+mdb093,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.17368140127144607
+mdb094,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.17839882046568628
+mdb095,F,ASYM,Malignant,466.0,517.0,29.0,A,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.22173545687806373
+mdb096,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.20288708256740196
+mdb097,F,ASYM,Benign,612.0,297.0,34.0,A,BI-RADS 3,Asymmetry,Architectural Distortion & Asymmetry,1,0,0.2885720645680147
+mdb098,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.3350566789215686
+mdb099,D,ASYM,Benign,714.0,340.0,23.0,C/D,BI-RADS 3,Asymmetry,Architectural Distortion & Asymmetry,1,0,0.2061535405177696
+mdb100,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.20031092026654412
+mdb101,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.18354468252144607
+mdb102,D,ASYM,Malignant,415.0,460.0,38.0,C/D,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.1519141103707108
+mdb103,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.19291681027879903
+mdb104,D,ASYM,Benign,357.0,365.0,50.0,C/D,BI-RADS 3,Asymmetry,Architectural Distortion & Asymmetry,1,0,0.1591964422487745
+mdb105,D,ASYM,Malignant,516.0,279.0,98.0,C/D,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.2882580327052696
+mdb106,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.25356397441789214
+mdb107,D,ASYM,Benign,600.0,621.0,111.0,C/D,BI-RADS 3,Asymmetry,Architectural Distortion & Asymmetry,1,0,0.2823258942248774
+mdb108,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.30741780598958335
+mdb109,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.22289967256433824
+mdb110,D,ASYM,Malignant,190.0,427.0,51.0,C/D,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.21993192784926469
+mdb111,D,ASYM,Malignant,505.0,575.0,107.0,C/D,BI-RADS 4,Asymmetry,Architectural Distortion & Asymmetry,1,1,0.2700212067248774
+mdb112,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.27714987362132354
+mdb113,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.14825080422794118
+mdb114,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.10413124234068627
+mdb115,G,ARCH,Malignant,461.0,532.0,117.0,B,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.32642822265625004
+mdb116,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.24013743681066177
+mdb117,G,ARCH,Malignant,480.0,576.0,84.0,B,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.19343692555147057
+mdb118,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1995873544730392
+mdb119,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.22753619025735294
+mdb120,G,ARCH,Malignant,423.0,262.0,79.0,B,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.22182401769301469
+mdb121,G,ARCH,Benign,492.0,434.0,87.0,B,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.2314551259957108
+mdb122,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.22317301432291664
+mdb123,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1940941904105392
+mdb124,G,ARCH,Malignant,366.0,620.0,33.0,B,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.19405828737745096
+mdb125,D,ARCH,Malignant,700.0,552.0,60.0,C/D,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.24259799134497548
+mdb126,D,ARCH,Benign,191.0,549.0,23.0,C/D,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.2836571786917892
+mdb127,G,ARCH,Benign,523.0,551.0,48.0,B,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.17444996553308822
+mdb128,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.15687997855392158
+mdb129,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2753035003063725
+mdb130,D,ARCH,Malignant,220.0,552.0,28.0,C/D,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.30358360140931373
+mdb131,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.49462555530024505
+mdb132,F,CIRC,Benign,252.0,788.0,52.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.5072454714307597
+mdb132,F,CIRC,Benign,335.0,766.0,18.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.5072454714307597
+mdb133,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.4198572495404411
+mdb134,F,MISC,Malignant,469.0,728.0,49.0,A,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.4116996017156862
+mdb135,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.38499085669424016
+mdb136,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.34664498123468135
+mdb137,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.21817387599571078
+mdb138,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2172396790747549
+mdb139,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.4568064970128676
+mdb140,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.4623446595435049
+mdb141,F,CIRC,Malignant,470.0,759.0,29.0,A,BI-RADS 4,Well-defined/Circumscribed Masses,Masses,3,1,0.3694175570618873
+mdb142,F,CIRC,Benign,347.0,636.0,26.0,A,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.3864262599571079
+mdb143,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.36523293887867647
+mdb144,F,MISC,Benign,233.0,994.0,29.0,A,BI-RADS 3,Miscellaneous/Ill-defined Masses,Masses,4,0,0.38151017731311276
+mdb144,F,MISC,Malignant,313.0,540.0,27.0,A,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.38151017731311276
+mdb145,D,SPIC,Benign,669.0,543.0,49.0,C/D,BI-RADS 3,Spiculated Masses,Masses,6,0,0.3427880380667892
+mdb146,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.33806319891237746
+mdb147,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.3662997376685049
+mdb148,F,SPIC,Malignant,326.0,607.0,174.0,A,BI-RADS 5,Spiculated Masses,Masses,6,1,0.3029552983302696
+mdb149,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.3479080499387255
+mdb150,F,ARCH,Benign,351.0,661.0,62.0,A,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.32119140625
+mdb151,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.6429993872549018
+mdb152,F,ARCH,Benign,675.0,486.0,48.0,A,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.6724293428308824
+mdb153,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.29833816827512255
+mdb154,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2729226505055147
+mdb155,F,ARCH,Malignant,448.0,480.0,95.0,A,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.3018700693167892
+mdb156,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2774038277420343
+mdb157,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2364224303002451
+mdb158,F,ARCH,Malignant,540.0,565.0,88.0,A,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.22801657284007354
+mdb159,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.29158935546875003
+mdb160,F,ARCH,Benign,536.0,519.0,61.0,A,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.2786211799172794
+mdb161,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.21518578622855392
+mdb162,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2043866325827206
+mdb163,D,ARCH,Benign,391.0,365.0,50.0,C/D,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.2781077665441176
+mdb164,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.27227974685968137
+mdb165,D,ARCH,Benign,537.0,490.0,42.0,C/D,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.1299524643841912
+mdb166,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1468896005667892
+mdb167,F,ARCH,Benign,574.0,657.0,35.0,A,BI-RADS 3,Architectural Distortion,Architectural Distortion & Asymmetry,0,0,0.21918705958946078
+mdb168,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.24860361136642156
+mdb169,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1893411075367647
+mdb170,D,ARCH,Malignant,489.0,480.0,82.0,C/D,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.1924371457567402
+mdb171,D,ARCH,Malignant,462.0,627.0,62.0,C/D,BI-RADS 5,Architectural Distortion,Architectural Distortion & Asymmetry,0,1,0.26998650045955885
+mdb172,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2590116613051471
+mdb173,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.3289076861213235
+mdb174,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.32830523322610294
+mdb175,G,SPIC,Benign,592.0,670.0,33.0,B,BI-RADS 3,Spiculated Masses,Masses,6,0,0.19621199065563727
+mdb176,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1786953795189951
+mdb177,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.13902635761335785
+mdb178,G,SPIC,Malignant,492.0,600.0,70.0,B,BI-RADS 5,Spiculated Masses,Masses,6,1,0.15558483647365196
+mdb179,D,SPIC,Malignant,600.0,514.0,67.0,C/D,BI-RADS 5,Spiculated Masses,Masses,6,1,0.1421185661764706
+mdb180,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.15659778071384803
+mdb181,G,SPIC,Malignant,519.0,362.0,54.0,B,BI-RADS 5,Spiculated Masses,Masses,6,1,0.19161017922794116
+mdb182,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.20269823261335784
+mdb183,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.26926676432291663
+mdb184,F,SPIC,Malignant,352.0,624.0,114.0,A,BI-RADS 5,Spiculated Masses,Masses,6,1,0.2925359987745098
+mdb185,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1646462833180147
+mdb186,G,SPIC,Malignant,403.0,524.0,47.0,B,BI-RADS 5,Spiculated Masses,Masses,6,1,0.15525979434742646
+mdb187,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.18550953584558827
+mdb188,G,SPIC,Benign,406.0,617.0,61.0,B,BI-RADS 3,Spiculated Masses,Masses,6,0,0.17020263671875
+mdb189,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.22332356770833334
+mdb190,G,SPIC,Benign,512.0,621.0,31.0,B,BI-RADS 3,Spiculated Masses,Masses,6,0,0.2019433115042892
+mdb191,G,SPIC,Benign,594.0,516.0,41.0,B,BI-RADS 3,Spiculated Masses,Masses,6,0,0.19510019339767154
+mdb192,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.18175742953431373
+mdb193,D,SPIC,Benign,399.0,563.0,132.0,C/D,BI-RADS 3,Spiculated Masses,Masses,6,0,0.2786707261029412
+mdb194,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2523861155790441
+mdb195,F,SPIC,Benign,725.0,129.0,26.0,A,BI-RADS 3,Spiculated Masses,Masses,6,0,0.2516761929381127
+mdb196,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2748051662071078
+mdb197,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.23805338541666665
+mdb198,D,SPIC,Benign,568.0,612.0,93.0,C/D,BI-RADS 3,Spiculated Masses,Masses,6,0,0.2164651309742647
+mdb199,D,SPIC,Benign,641.0,177.0,31.0,C/D,BI-RADS 3,Spiculated Masses,Masses,6,0,0.22429127412683825
+mdb200,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.20745562385110294
+mdb201,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.30999205346200975
+mdb202,D,SPIC,Malignant,557.0,772.0,37.0,C/D,BI-RADS 5,Spiculated Masses,Masses,6,1,0.3060678519454657
+mdb203,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.27587268305759804
+mdb204,F,SPIC,Benign,336.0,399.0,21.0,A,BI-RADS 3,Spiculated Masses,Masses,6,0,0.2794964958639706
+mdb205,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2534663181678921
+mdb206,F,SPIC,Malignant,368.0,200.0,17.0,A,BI-RADS 5,Spiculated Masses,Masses,6,1,0.23623812806372546
+mdb207,D,SPIC,Benign,571.0,564.0,19.0,C/D,BI-RADS 3,Spiculated Masses,Masses,6,0,0.17306315104166667
+mdb208,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.21116464652267158
+mdb209,G,CALC,Malignant,647.0,503.0,87.0,B,BI-RADS 4,Calcification,Calcification,2,1,0.20729406020220587
+mdb210,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2193993661917892
+mdb211,G,CALC,Malignant,680.0,327.0,13.0,B,BI-RADS 4,Calcification,Calcification,2,1,0.2321540383731618
+mdb212,G,CALC,Benign,687.0,882.0,3.0,B,BI-RADS 2,Calcification,Calcification,2,0,0.21810613893995096
+mdb213,G,CALC,Malignant,547.0,520.0,45.0,B,BI-RADS 4,Calcification,Calcification,2,1,0.16126876531862744
+mdb214,G,CALC,Benign,582.0,916.0,11.0,B,BI-RADS 2,Calcification,Calcification,2,0,0.14739032820159315
+mdb215,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.29590035232843137
+mdb216,D,CALC,Malignant,,,,C/D,BI-RADS 4,Calcification,Calcification,2,1,0.2826562021292892
+mdb217,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.24573687385110293
+mdb218,G,CALC,Benign,519.0,629.0,8.0,B,BI-RADS 2,Calcification,Calcification,2,0,0.22842084099264703
+mdb219,G,CALC,Benign,546.0,756.0,29.0,B,BI-RADS 2,Calcification,Calcification,2,0,0.28854549632352944
+mdb220,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2795986998314951
+mdb221,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.20665666168811275
+mdb222,D,CALC,Benign,398.0,427.0,17.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.21019909428615197
+mdb223,D,CALC,Benign,523.0,482.0,29.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.14680391199448528
+mdb223,D,CALC,Benign,591.0,529.0,6.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.14680391199448528
+mdb224,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1517111385569853
+mdb225,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.16076564414828431
+mdb226,D,CALC,Benign,287.0,610.0,7.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.1591885435814951
+mdb226,D,CALC,Benign,329.0,550.0,25.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.1591885435814951
+mdb226,D,CALC,Benign,531.0,721.0,8.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.1591885435814951
+mdb227,G,CALC,Benign,504.0,467.0,9.0,B,BI-RADS 2,Calcification,Calcification,2,0,0.19937313304227944
+mdb228,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1873805625765931
+mdb229,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.22440736060049019
+mdb230,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.21869853898590685
+mdb231,F,CALC,Malignant,603.0,538.0,44.0,A,BI-RADS 4,Calcification,Calcification,2,1,0.2544771082261029
+mdb232,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2675637637867647
+mdb233,G,CALC,Malignant,,,,B,BI-RADS 4,Calcification,Calcification,2,1,0.18954958448223036
+mdb234,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.12324458103553922
+mdb235,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2018221986060049
+mdb236,D,CALC,Benign,276.0,824.0,14.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.2689527324601716
+mdb237,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.1773494944852941
+mdb238,F,CALC,Malignant,522.0,553.0,17.0,A,BI-RADS 4,Calcification,Calcification,2,1,0.20303596047794117
+mdb239,D,CALC,Malignant,645.0,755.0,40.0,C/D,BI-RADS 4,Calcification,Calcification,2,1,0.31869159773284317
+mdb239,D,CALC,Malignant,567.0,808.0,25.0,C/D,BI-RADS 4,Calcification,Calcification,2,1,0.31869159773284317
+mdb240,D,CALC,Benign,643.0,614.0,23.0,C/D,BI-RADS 2,Calcification,Calcification,2,0,0.32382716758578434
+mdb241,D,CALC,Malignant,453.0,678.0,38.0,C/D,BI-RADS 4,Calcification,Calcification,2,1,0.20219247855392156
+mdb242,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.19505256204044116
+mdb243,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.22142046760110295
+mdb244,D,CIRC,Benign,466.0,567.0,52.0,C/D,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.24656982421875
+mdb245,F,CALC,Malignant,,,,A,BI-RADS 4,Calcification,Calcification,2,1,0.17105425666360294
+mdb246,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.16229726753982843
+mdb247,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.21791082643995097
+mdb248,F,CALC,Benign,378.0,601.0,10.0,A,BI-RADS 2,Calcification,Calcification,2,0,0.21192435470281862
+mdb249,D,CALC,Malignant,544.0,508.0,48.0,C/D,BI-RADS 4,Calcification,Calcification,2,1,0.22007290709252453
+mdb249,D,CALC,Malignant,575.0,639.0,64.0,C/D,BI-RADS 4,Calcification,Calcification,2,1,0.22007290709252453
+mdb250,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.21155646829044117
+mdb251,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.1863724054074755
+mdb252,F,CALC,Benign,439.0,367.0,23.0,A,BI-RADS 2,Calcification,Calcification,2,0,0.18486735026041667
+mdb253,D,CALC,Malignant,733.0,564.0,28.0,C/D,BI-RADS 4,Calcification,Calcification,2,1,0.30183751723345587
+mdb254,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.30673828124999997
+mdb255,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.276605344286152
+mdb256,F,CALC,Malignant,400.0,484.0,37.0,A,BI-RADS 4,Calcification,Calcification,2,1,0.2622369504442402
+mdb257,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.24102472043504902
+mdb258,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.26114884918811276
+mdb259,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2580915862438725
+mdb260,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.27724968405330885
+mdb261,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.11801111557904412
+mdb262,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.13430127910539216
+mdb263,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.20220037722120096
+mdb264,G,MISC,Malignant,596.0,431.0,36.0,B,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.21663866230085782
+mdb265,G,MISC,Malignant,593.0,498.0,60.0,B,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.19541805491727943
+mdb266,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1758123659620098
+mdb267,F,MISC,Malignant,793.0,481.0,56.0,A,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.3026599360447304
+mdb268,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.272155522365196
+mdb269,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.1784713445925245
+mdb270,G,CIRC,Malignant,356.0,945.0,72.0,B,BI-RADS 4,Well-defined/Circumscribed Masses,Masses,3,1,0.16785026999080882
+mdb271,F,MISC,Malignant,784.0,270.0,68.0,A,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.268292356004902
+mdb272,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2435415230545343
+mdb273,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.27305477366727937
+mdb274,F,MISC,Malignant,127.0,505.0,123.0,A,BI-RADS 4,Miscellaneous/Ill-defined Masses,Masses,4,1,0.4110662722120098
+mdb275,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.22046712239583333
+mdb276,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.26053442861519605
+mdb277,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.2073950674019608
+mdb278,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.19398743872549018
+mdb279,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.3148205327052696
+mdb280,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.4907738779105392
+mdb281,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1587512446384804
+mdb282,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.17265337775735293
+mdb283,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2015936159620098
+mdb284,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1491488587622549
+mdb285,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.21117469937193628
+mdb286,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.1880816291360294
+mdb287,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.11523293887867649
+mdb288,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.11665134803921567
+mdb289,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.14446016199448528
+mdb290,D,CIRC,Benign,337.0,353.0,45.0,C/D,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.12398944929534313
+mdb291,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.25810594745710785
+mdb292,G,NORM,Normal,0.0,0.0,0.0,B,BI-RADS 1,Normal,Normal,5,2,0.25629164751838235
+mdb293,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2595207663143382
+mdb294,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.26015984030330885
+mdb295,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.3356789981617647
+mdb296,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.3121462354473039
+mdb297,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.22662784352022058
+mdb298,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.21731555415134804
+mdb299,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2407556870404412
+mdb300,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2202469171262255
+mdb301,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.1730459175857843
+mdb302,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.16176757812499998
+mdb303,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.18079331341911764
+mdb304,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.17004753561580882
+mdb305,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.20958563112745096
+mdb306,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.19973024854473037
+mdb307,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.26845822801776964
+mdb308,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.25674929151348036
+mdb309,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.28355856502757354
+mdb310,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2812140969669118
+mdb311,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.3024406881893382
+mdb312,F,MISC,Benign,240.0,263.0,20.0,A,BI-RADS 3,Miscellaneous/Ill-defined Masses,Masses,4,0,0.2527568742340686
+mdb313,F,NORM,Normal,0.0,0.0,0.0,A,BI-RADS 1,Normal,Normal,5,2,0.2555743049172794
+mdb314,F,MISC,Benign,518.0,191.0,39.0,A,BI-RADS 3,Miscellaneous/Ill-defined Masses,Masses,4,0,0.27390495749080884
+mdb315,D,CIRC,Benign,516.0,447.0,93.0,C/D,BI-RADS 2,Well-defined/Circumscribed Masses,Masses,3,0,0.24091413909313722
+mdb316,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.2581210267310049
+mdb317,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.17348608877144608
+mdb318,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.17276252297794115
+mdb319,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.30989559397977945
+mdb320,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.3359209846047794
+mdb321,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.23693321078431373
+mdb322,D,NORM,Normal,0.0,0.0,0.0,C/D,BI-RADS 1,Normal,Normal,5,2,0.23080384497549017
